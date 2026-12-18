@@ -46,7 +46,7 @@ h1,h2,h3{font-family:CG,Georgia,serif;font-weight:600;margin:0;line-height:1.05}
 
 /* portada */
 .hero{position:relative;text-align:center;padding:42px 0 56px;overflow:hidden;background:radial-gradient(70% 60% at 50% 0%,rgba(194,22,31,.45),transparent 70%)}
-.cartel{position:relative;max-width:760px;margin:0 auto;padding:22px 26px;border-radius:6px;background:linear-gradient(180deg,#E57AAE,#CF4F8C);border:5px solid #C9A367;box-shadow:0 0 0 1px #6E4C1E,0 0 60px rgba(224,106,160,.45),inset 0 0 40px rgba(255,255,255,.25);animation:enciende 1.4s ease both}
+.cartel{position:relative;max-width:760px;margin:0 auto;padding:22px 26px;border-radius:6px;background:linear-gradient(180deg,#E57AAE,#CF4F8C);border:5px solid #C9A367;box-shadow:0 0 0 1px #6E4C1E,0 0 60px rgba(224,106,160,.45),inset 0 0 40px rgba(255,255,255,.25);animation:enciende 1.4s ease both,neon 9s linear 3.6s infinite}
 .cartel img{display:block;width:100%;height:auto;filter:drop-shadow(0 0 6px rgba(255,255,255,.55))}
 .tejado{display:block;width:min(820px,100%);height:26px;margin:0 auto -2px;background:linear-gradient(#3A1A12,#22100B);clip-path:polygon(0 100%,4% 20%,8% 0,92% 0,96% 20%,100% 100%);opacity:.9}
 .hero .tag{display:block;margin-top:28px}
@@ -60,6 +60,7 @@ h1,h2,h3{font-family:CG,Georgia,serif;font-weight:600;margin:0;line-height:1.05}
 .estado i{width:8px;height:8px;border-radius:50%;background:var(--dim)}
 .estado.abierto i{background:#5BD68A;box-shadow:0 0 0 4px rgba(91,214,138,.15)}
 .domc{display:inline-flex;align-items:center;gap:8px;margin:12px 0 0;padding:7px 14px;border-radius:99px;background:rgba(228,184,95,.1);border:1px solid rgba(228,184,95,.3);color:var(--oro);font-size:13.5px;font-weight:600}
+@keyframes neon{0%,100%{filter:none}1%{filter:brightness(.55)}2%{filter:none}3%{filter:brightness(.6)}4.5%{filter:none}52%{filter:none}53%{filter:brightness(.65)}54%{filter:none}}
 @keyframes enciende{0%{opacity:0;filter:brightness(.3)}40%{opacity:1;filter:brightness(.5)}50%{filter:brightness(1.1)}60%{filter:brightness(.7)}100%{filter:none}}
 
 /* secciones */
@@ -145,12 +146,12 @@ footer img{height:44px;width:auto;margin:0 auto 14px;display:block;opacity:.9}
 .intro::before{left:0}.intro::after{right:0;background:linear-gradient(270deg,#7E0D12,var(--rojo));animation-name:cortina2}
 .intro img{position:relative;z-index:1;width:min(560px,82vw);height:auto;animation:sello 1.1s cubic-bezier(.2,1.2,.4,1) both;filter:drop-shadow(0 0 14px rgba(255,255,255,.4))}
 .ya-visto .intro{display:none}
-.ya-visto .cartel{animation:none}
+.ya-visto .cartel{animation:neon 9s linear 1.5s infinite}
 @keyframes sello{0%{opacity:0;transform:scale(.7)}100%{opacity:1;transform:none}}
 @keyframes cortina{to{transform:translateX(-100%)}}
 @keyframes cortina2{to{transform:translateX(100%)}}
 @keyframes fuera{to{opacity:0;visibility:hidden}}
-.cartel{animation-delay:2.1s}
+.cartel{animation-delay:2.1s,5.7s}
 
 @media(max-width:900px){.menus{grid-template-columns:1fr 1fr}}
 @media(max-width:860px){
@@ -262,6 +263,6 @@ footer img{height:44px;width:auto;margin:0 auto 14px;display:block;opacity:.9}
  <a href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante%20Hong%20Kong%20G%C3%BC%C3%ADmar&amp;query_place_id=ChIJvxMMM5wuQAwRXmFMYYbkicI" target="_blank" rel="noopener"><svg class="ic"><use href="#i-map"/></svg><span data-i="bLlegar">Cómo llegar</span></a>
 </nav>
 
-<script src="app.js?v=1"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>

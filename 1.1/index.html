@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Restaurante Chino Hong Kong · Güímar · Carta, horario y comida a domicilio</title>
+<meta name="description" content="Restaurante Chino Hong Kong en la Av. Obispo Pérez Cáceres 18, Güímar (Tenerife). Más de 130 platos, menús para compartir, comida para llevar y a domicilio. Llámanos al 922 52 46 06.">
+<meta name="theme-color" content="#F4ECDF">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; frame-src https://www.google.com https://maps.google.com; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="intro.js"></script>
+<link rel="icon" href="../assets/icono.png">
+<meta property="og:title" content="Restaurante Chino Hong Kong · Güímar">
+<meta property="og:image" content="../assets/compartir.jpg">
+<style>
+@font-face{font-family:CG;src:url(fuentes/cormorant.ttf) format("truetype");font-weight:300 700;font-display:swap}
+@font-face{font-family:DMS;src:url(fuentes/dmsans.woff) format("woff");font-weight:100 900;font-display:swap}
+@font-face{font-family:ZH;src:url(fuentes/zh-bold.woff) format("woff");font-display:block}
+@font-face{font-family:ZHK;src:url(fuentes/zh-black.woff) format("woff");font-display:block}
+:root{--papel:#F4ECDF;--papel2:#EDE2D0;--papel3:#E5D7C0;--tinta:#1C1714;--tinta2:#3B322B;--mut:#6B5D50;--dim:#97887A;--rojo:#B3261E;--rojo2:#8C1B15;--oro:#A8843F;--line:#D6C6AD}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 16px/1.65 DMS,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;background:radial-gradient(120% 80% at 50% -10%,transparent 60%,rgba(120,90,50,.12)),repeating-linear-gradient(0deg,rgba(120,90,50,.025) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(120,90,50,.02) 0 1px,transparent 1px 4px)}
+main,header,footer,.barra{position:relative;z-index:1}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.ic{width:18px;height:18px;flex:none}
+.cap{text-transform:uppercase;letter-spacing:.34em;font-size:11.5px;font-weight:600;color:var(--rojo)}
+h1,h2,h3,.pr,.num,.mh strong{font-variant-numeric:lining-nums}
+h1,h2,h3{font-family:CG,Georgia,serif;font-weight:500;margin:0;line-height:1.05}
+.sello{width:56px;height:56px;display:block}
+
+/* cabecera */
+.top{position:sticky;top:0;z-index:30;background:rgba(244,236,223,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .sello{width:40px;height:40px}
+.brand b{white-space:nowrap;font:500 21px/1 CG,serif;letter-spacing:.22em;text-transform:uppercase}
+.brand small{display:block;font:600 9.5px DMS,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--mut);margin-top:4px}
+.nav{display:flex;gap:30px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.nav a:hover{color:var(--rojo)}
+.tr{display:flex;align-items:center;gap:10px}
+.rtop{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 14px;border:1px solid var(--tinta2);font-size:12px;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.rtop svg{width:14px;height:14px;color:var(--rojo)}
+.langs{display:flex;border:1px solid var(--line)}
+.langs button{padding:6px 10px;font-size:11.5px;font-weight:600;letter-spacing:.08em;color:var(--dim)}
+.langs button[aria-pressed=true]{background:var(--tinta);color:var(--papel)}
+
+/* portada */
+.hero{position:relative;overflow:hidden;min-height:min(760px,92vh);display:flex;align-items:center;padding:60px 0 170px}
+.sol{position:absolute;right:12%;top:12%;width:min(420px,60vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 40%,#D2463B,var(--rojo) 55%,#9C2019);opacity:.9;filter:blur(.3px)}
+.vert{position:absolute;right:calc(12% + min(210px,30vw) - .5em);top:8%;font:400 clamp(110px,15vw,190px)/1 ZHK,serif;writing-mode:vertical-rl;color:var(--tinta);letter-spacing:.06em;text-shadow:0 0 1px rgba(28,23,20,.4)}
+.montes{position:absolute;left:0;right:0;bottom:0;height:300px;pointer-events:none}
+.hero .in{position:relative;z-index:2;max-width:560px}
+.hero .sello{width:74px;height:74px;margin-bottom:26px}
+.hero .cap{display:block}
+.marca{font:300 clamp(54px,8.6vw,104px)/.95 CG,serif;letter-spacing:.14em;text-transform:uppercase;margin:16px 0 0}
+.marca span{display:block;font-size:.42em;letter-spacing:.42em;color:var(--mut);margin-top:16px}
+.hero h1{font:italic 400 clamp(22px,2.6vw,30px)/1.3 CG,serif;color:var(--tinta2);margin:26px 0 0}
+.hero p{color:var(--mut);margin:12px 0 0;max-width:470px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--tinta2);background:rgba(244,236,223,.6);transition:background .25s,color .25s}
+.btn:hover{background:var(--tinta);color:var(--papel)}
+.btn-a{background:var(--rojo);border-color:var(--rojo);color:#FBF3E8}
+.btn-a:hover{background:var(--rojo2);color:#fff}
+.estado{display:flex;align-items:center;gap:8px;margin-top:24px;font-size:13.5px;color:var(--mut)}
+.estado i{width:7px;height:7px;border-radius:50%;background:var(--dim)}
+.estado.abierto i{background:#3F8F5A;box-shadow:0 0 0 4px rgba(63,143,90,.15)}
+.domc{display:inline-flex;align-items:center;gap:8px;margin-top:10px;font-size:13.5px;color:var(--tinta2)}
+.domc svg{color:var(--rojo)}
+
+/* secciones */
+section{padding:96px 0 0}
+.hd{text-align:center;margin-bottom:40px}
+.hd .zh{display:block;font:400 30px/1 ZH,serif;color:var(--rojo);letter-spacing:.3em;margin-right:-.3em}
+.hd h2{font-size:clamp(40px,5.4vw,58px);font-weight:400;letter-spacing:.04em;margin-top:14px}
+.nudo{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:16px;color:var(--oro)}
+.nudo::before,.nudo::after{content:"";width:90px;height:1px;background:linear-gradient(90deg,transparent,var(--oro))}
+.nudo::after{background:linear-gradient(90deg,var(--oro),transparent)}
+.nudo svg{width:22px;height:22px}
+
+/* menús */
+.menus{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.mn{position:relative;padding:28px 26px 24px;background:linear-gradient(180deg,#F8F2E8,#F1E7D7);border:1px solid var(--line);overflow:hidden}
+.mn::before{content:"";position:absolute;inset:7px;border:1px solid rgba(168,132,63,.35);pointer-events:none}
+.mz{position:absolute;right:16px;bottom:-14px;font:400 96px/1 ZHK,serif;color:rgba(179,38,30,.07)}
+.mh{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;position:relative}
+.ml{display:block;font:600 11px DMS,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--rojo)}
+.mh b{display:block;font:400 26px/1.15 CG,serif;margin-top:4px}
+.mh strong{font:500 19px/1 DMS,sans-serif;color:var(--rojo);white-space:nowrap;letter-spacing:.02em}
+.mn p{position:relative;margin:14px 0 0;color:var(--mut);font-size:14px;line-height:1.6}
+
+/* carta */
+.tabs{position:sticky;top:68px;z-index:20;background:rgba(244,236,223,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs .in{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:0 22px;max-width:1140px;margin:0 auto}
+.tabs .in::-webkit-scrollbar{display:none}
+.tabs button{flex:none;padding:7px 14px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);white-space:nowrap;border:1px solid transparent}
+.tabs button[aria-pressed=true]{color:var(--rojo);border-color:var(--rojo)}
+.buscar{display:block;width:100%;max-width:520px;margin:30px auto 6px;padding:12px 4px;border:0;border-bottom:1px solid var(--tinta2);background:transparent;outline:none;text-align:center;font-size:15px}
+.buscar:focus{border-color:var(--rojo)}
+.buscar::placeholder{color:var(--dim)}
+.numn{color:var(--dim);font-size:13px;margin:0 0 40px;text-align:center}
+.cat{margin:0 0 56px}
+.cat h3{display:flex;align-items:center;gap:16px;margin:0 0 10px}
+.cat h3 .zh{flex:none;width:52px;height:52px;display:grid;place-items:center;background:var(--rojo);color:#F6EEE2;font:400 22px/1 ZHK,serif;border-radius:3px;box-shadow:inset 0 0 0 3px var(--rojo),inset 0 0 0 4px rgba(246,238,226,.8)}
+.cat h3 .zh:not(:empty){letter-spacing:0}
+.cat h3 .t{font-size:34px;font-weight:400;letter-spacing:.06em}
+.cat h3::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--oro),transparent);margin-left:6px}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.it{display:flex;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px solid rgba(214,198,173,.6)}
+.num{flex:none;min-width:36px;font:600 12px/1 DMS,sans-serif;color:var(--rojo);letter-spacing:.06em}
+.tx b{font-weight:500;font-size:15.5px}
+.tx p{margin:2px 0 0;color:var(--dim);font-size:12.5px;font-style:italic}
+.tx em{display:block;font-style:normal;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--oro);margin-top:2px}
+.it i{flex:1;min-width:14px;border-bottom:1px dotted rgba(59,50,43,.35);transform:translateY(-4px)}
+.pr{flex:none;font:500 15.5px/1 DMS,sans-serif;color:var(--tinta);white-space:nowrap;letter-spacing:.02em}
+.vacio{display:none;text-align:center;color:var(--mut);padding:20px 0}
+.nota{color:var(--dim);font-size:13px;text-align:center}
+
+/* reseñas */
+.res{position:relative;text-align:center;padding:64px 26px;background:var(--tinta);color:var(--papel);overflow:hidden}
+.res::before{content:"評價";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:400 240px/1 ZHK,serif;color:rgba(244,236,223,.04);white-space:nowrap}
+.res .stars{position:relative;display:flex;justify-content:center;gap:8px;color:#C9A45A;margin-bottom:16px}
+.res .stars svg{width:20px;height:20px}
+.res h2{position:relative;font-size:clamp(38px,5vw,52px);font-weight:400;margin:0 0 14px}
+.res p{position:relative;color:#CDBFAE;margin:0 auto 26px;max-width:520px}
+.res .actions{position:relative;justify-content:center}
+.res .btn{border-color:#8C7B68;background:transparent;color:var(--papel)}
+.res .btn:hover{background:var(--papel);color:var(--tinta)}
+.res .btn-a{background:var(--rojo);border-color:var(--rojo)}
+
+/* dónde */
+.donde{display:grid;grid-template-columns:1fr 1.15fr;gap:0;border:1px solid var(--line)}
+.info{padding:34px;background:#F8F2E8}
+.info h3{font-size:30px;font-weight:400;margin:0 0 8px}
+.info .lin{display:flex;gap:14px;padding:15px 0;border-bottom:1px solid var(--line);color:var(--mut)}
+.info .lin:last-of-type{border:0}
+.info .lin .ic{color:var(--rojo);margin-top:4px}
+.info .lin b{color:var(--tinta);font-weight:600;display:block}
+.hor{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:4px}
+.hor td{padding:4px 0;vertical-align:top}.hor td:last-child{text-align:right;color:var(--tinta)}
+.hor tr.hoy td{color:var(--rojo);font-weight:700}
+.info .actions{margin-top:18px}
+.mapa{min-height:420px;background:var(--papel2)}
+.mapa iframe{width:100%;height:100%;min-height:420px;border:0;filter:sepia(.35) saturate(.75) contrast(.95)}
+
+footer{margin-top:100px;padding:56px 0 120px;text-align:center;color:var(--mut);font-size:13.5px;border-top:1px solid var(--line)}
+footer .sello{width:52px;height:52px;margin:0 auto 16px}
+footer b{display:block;font:500 22px/1 CG,serif;letter-spacing:.24em;text-transform:uppercase;color:var(--tinta);margin-bottom:10px}
+
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;grid-template-columns:repeat(3,1fr);background:var(--tinta);padding-bottom:env(safe-area-inset-bottom)}
+.barra a{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 0 9px;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#CDBFAE}
+.barra a.m{background:var(--rojo);color:#fff}
+
+.rv{opacity:0;transform:translateY(18px);transition:opacity 1.1s ease,transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.rv.on{opacity:1;transform:none}
+
+/* entrada: el sello se estampa sobre el papel */
+.intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:var(--papel);animation:fuera .9s ease 2.1s forwards;pointer-events:none}
+.intro .sello{width:min(150px,36vw);height:auto;aspect-ratio:1;animation:estampa .7s cubic-bezier(.3,1.4,.5,1) .3s both}
+.intro .lt{position:absolute;bottom:22%;left:0;right:0;text-align:center;font:300 clamp(26px,4vw,38px)/1 CG,serif;letter-spacing:.5em;text-transform:uppercase;margin-right:-.5em;color:var(--tinta);animation:apar 1s ease .9s both}
+.ya-visto .intro{display:none}
+@keyframes estampa{0%{opacity:0;transform:scale(1.8) rotate(-8deg)}70%{opacity:1}100%{opacity:1;transform:scale(1) rotate(-3deg)}}
+@keyframes apar{from{opacity:0;letter-spacing:.8em}to{opacity:1}}
+@keyframes fuera{to{opacity:0;visibility:hidden}}
+.hero .in>*{animation:sube 1.2s cubic-bezier(.2,.7,.2,1) both}
+.hero .in>*:nth-child(2){animation-delay:.1s}.hero .in>*:nth-child(3){animation-delay:.2s}.hero .in>*:nth-child(4){animation-delay:.3s}.hero .in>*:nth-child(n+5){animation-delay:.4s}
+html:not(.ya-visto) .hero .in>*{animation-delay:2.4s}
+@keyframes sube{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.vert{animation:tinta 2s ease .2s both}html:not(.ya-visto) .vert{animation-delay:2.2s}
+@keyframes tinta{from{opacity:0;filter:blur(8px)}to{opacity:1;filter:none}}
+
+@media(max-width:960px){.menus{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){
+ .nav{display:none}
+ .hero{min-height:auto;padding:40px 0 150px}
+ .sol{right:-70px;top:18px;width:220px;opacity:.85}
+ .vert{right:calc(110px - 70px - .5em);top:6px;font-size:84px;opacity:.92}
+ .hero .in>.sello{margin-bottom:150px}
+ .hero .in{max-width:none}
+ .items{grid-template-columns:1fr}
+ .donde{grid-template-columns:1fr}
+ .barra{display:grid}
+ section{padding-top:72px}
+ .montes{height:200px}
+}
+@media(max-width:600px){.menus{grid-template-columns:1fr}.brand small{display:none}.cat h3 .t{font-size:28px}.cat h3 .zh{width:44px;height:44px;font-size:18px}}
+@media(max-width:400px){.brand b{font-size:16px;letter-spacing:.14em}.rtop .l{display:none}.rtop{padding:0 10px}.langs button{padding:6px 7px}.brand b{font-size:17px;letter-spacing:.16em}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs><filter id="tinta" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="1.3"/></filter></defs>
+ <symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+ <symbol id="i-map" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+ <symbol id="i-menu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></g></symbol>
+ <symbol id="i-moto" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17" r="3"/><circle cx="18.5" cy="17" r="3"/><path d="M8.5 17h6l3-7h-4M5.5 17l3-6h5"/><path d="M15 6h3l1.5 4"/></g></symbol>
+ <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+ <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
+ <symbol id="i-nudo" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.2"><rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)"/><rect x="9" y="9" width="6" height="6" transform="rotate(45 12 12)"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3"/></g></symbol>
+</svg>
+
+<div class="intro" aria-hidden="true"><svg class="sello" viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" rx="7" fill="#B3261E" filter="url(#tinta)"/><rect x="10" y="10" width="80" height="80" rx="3" fill="none" stroke="#F6EEE2" stroke-width="2.2" filter="url(#tinta)"/><text x="50" y="47" text-anchor="middle" font-family="ZHK" font-size="34" fill="#F6EEE2">香</text><text x="50" y="83" text-anchor="middle" font-family="ZHK" font-size="34" fill="#F6EEE2">港</text></svg><div class="lt">Hong Kong</div></div>
+
+<header class="top"><div class="wrap">
+ <a class="brand" href="#inicio" aria-label="Restaurante Chino Hong Kong"><svg class="sello" viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" rx="7" fill="#B3261E" filter="url(#tinta)"/><rect x="10" y="10" width="80" height="80" rx="3" fill="none" stroke="#F6EEE2" stroke-width="2.2" filter="url(#tinta)"/><text x="50" y="47" text-anchor="middle" font-family="ZHK" font-size="34" fill="#F6EEE2">香</text><text x="50" y="83" text-anchor="middle" font-family="ZHK" font-size="34" fill="#F6EEE2">港</text></svg><div><b>Hong Kong</b><small>Restaurante chino · Güímar</small></div></a>
+ <nav class="nav"><a href="#menus" data-i="nMen">Menús</a><a href="#carta" data-i="nCarta">Carta</a><a href="#donde" data-i="nDonde">Dónde estamos</a></nav>
+ <div class="tr"><a class="rtop" href="https://search.google.com/local/writereview?placeid=ChIJvxMMM5wuQAwRXmFMYYbkicI" target="_blank" rel="noopener" aria-label="Déjanos tu reseña en Google"><svg><use href="#i-star"/></svg><span class="l" data-i="rTop">Reseña</span></a>
+ <div class="langs" role="group" aria-label="Idioma"><button data-l="es" aria-pressed="true">ES</button><button data-l="en" aria-pressed="false">EN</button><button data-l="fr" aria-pressed="false">FR</button><button data-l="de" aria-pressed="false">DE</button></div></div>
+</div></header>
+
+<main id="inicio">
+<div class="hero">
+ <div class="sol" aria-hidden="true"></div>
+ <div class="vert" aria-hidden="true">香港</div>
+ <svg class="montes" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true">
+  <defs>
+   <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B322B" stop-opacity=".35"/><stop offset="1" stop-color="#3B322B" stop-opacity="0"/></linearGradient>
+   <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1C1714" stop-opacity=".55"/><stop offset="1" stop-color="#1C1714" stop-opacity=".05"/></linearGradient>
+   <linearGradient id="m3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1C1714" stop-opacity=".85"/><stop offset=".7" stop-color="#1C1714" stop-opacity=".25"/><stop offset="1" stop-color="#F4ECDF" stop-opacity="1"/></linearGradient>
+   <filter id="bruma"><feGaussianBlur stdDeviation="2.5"/></filter>
+  </defs>
+  <path filter="url(#bruma)" fill="url(#m1)" d="M0 170 C80 120 140 80 210 95 C260 105 290 60 350 50 C420 40 450 110 520 120 C600 130 640 70 720 60 C800 50 840 120 920 125 C1000 130 1060 70 1130 75 C1210 80 1260 130 1330 120 C1380 112 1410 100 1440 105 V300 H0Z"/>
+  <path fill="url(#m2)" d="M0 220 C70 200 120 150 190 160 C250 168 270 200 330 195 C400 188 430 130 500 135 C560 140 590 205 660 210 C740 215 780 165 860 160 C930 156 960 210 1040 214 C1120 218 1170 170 1240 168 C1320 166 1380 205 1440 200 V300 H0Z"/>
+  <path fill="url(#m3)" d="M0 268 C90 250 160 230 240 238 C320 246 360 275 440 270 C540 263 590 236 690 240 C790 244 830 272 930 270 C1030 268 1090 240 1180 242 C1270 244 1340 268 1440 262 V300 H0Z"/>
+ </svg>
+ <div class="wrap" style="width:100%"><div class="in">
+  <svg class="sello" viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" rx="7" fill="#B3261E" filter="url(#tinta)"/><rect x="10" y="10" width="80" height="80" rx="3" fill="none" stroke="#F6EEE2" stroke-width="2.2" filter="url(#tinta)"/><text x="50" y="47" text-anchor="middle" font-family="ZHK" font-size="34" fill="#F6EEE2">香</text><text x="50" y="83" text-anchor="middle" font-family="ZHK" font-size="34" fill="#F6EEE2">港</text></svg>
+  <span class="cap" data-i="tag">Restaurante chino · Güímar</span>
+  <div class="marca">Hong Kong</div>
+  <h1 data-i="h1">Cocina china, hecha al momento</h1>
+  <p data-i="lead">Más de 130 platos: arroces, tallarines, pato, langostinos, planchas calientes y menús para compartir. Para comer aquí, para llevar o a domicilio.</p>
+  <div class="actions">
+   <a class="btn btn-a" href="#carta"><svg class="ic"><use href="#i-menu"/></svg><span data-i="bCarta">Ver la carta</span></a>
+   <a class="btn" href="tel:+34922524606"><svg class="ic"><use href="#i-tel"/></svg><span>922 52 46 06</span></a>
+  </div>
+  <div class="estado" id="estado"><i></i><span></span></div>
+  <span class="domc"><svg class="ic"><use href="#i-moto"/></svg><span data-i="domC">Servicio a domicilio · pedido mínimo 10 €</span></span>
+ </div></div>
+</div>
+
+<section id="menus"><div class="wrap">
+ <div class="hd rv"><span class="zh" aria-hidden="true">套餐</span><h2 data-i="mT">Menús especiales</h2><div class="nudo"><svg><use href="#i-nudo"/></svg></div></div>
+ <div class="menus" id="menus-in"></div>
+</div></section>
+
+<section id="carta">
+ <div class="wrap hd rv"><span class="zh" aria-hidden="true">菜單</span><h2 data-i="cT">La carta</h2><div class="nudo"><svg><use href="#i-nudo"/></svg></div></div>
+ <div class="tabs"><div class="in" id="tabs"></div></div>
+ <div class="wrap">
+  <input class="buscar" id="buscar" type="search" placeholder="Busca un plato o un número…" aria-label="Buscar en la carta">
+  <p class="numn" data-i="numN">Pide por teléfono diciendo el número del plato.</p>
+  <div id="menu"></div>
+  <p class="vacio" id="vacio" data-i="vacio">No hay ningún plato con ese nombre.</p>
+  <p class="nota" data-i="nota">IGIC incluido. ¿Alergias o intolerancias? Pregúntanos y te informamos de los alérgenos de cada plato.</p>
+ </div>
+</section>
+
+<section id="resenas"><div class="wrap">
+ <div class="res rv">
+  <div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+  <h2 data-i="rT">¿Te ha gustado?</h2>
+  <p data-i="rD">Tu opinión nos ayuda muchísimo. Déjanos una reseña en Google, solo te llevará un minuto.</p>
+  <div class="actions">
+   <a class="btn btn-a" href="https://search.google.com/local/writereview?placeid=ChIJvxMMM5wuQAwRXmFMYYbkicI" target="_blank" rel="noopener"><svg class="ic"><use href="#i-star"/></svg><span data-i="rB">Escribir una reseña</span></a>
+   <a class="btn" href="https://search.google.com/local/reviews?placeid=ChIJvxMMM5wuQAwRXmFMYYbkicI" target="_blank" rel="noopener"><span data-i="rV">Ver las reseñas</span></a>
+  </div>
+ </div>
+</div></section>
+
+<section id="donde"><div class="wrap">
+ <div class="hd rv"><span class="zh" aria-hidden="true">歡迎光臨</span><h2 data-i="dT">Dónde estamos</h2><div class="nudo"><svg><use href="#i-nudo"/></svg></div></div>
+ <div class="donde rv">
+  <div class="info">
+   <h3>Restaurante Chino Hong Kong</h3>
+   <div class="lin"><svg class="ic"><use href="#i-map"/></svg><div><b>Av. del Obispo Pérez Cáceres, 18</b>38500 Güímar · Tenerife</div></div>
+   <div class="lin"><svg class="ic"><use href="#i-tel"/></svg><div><b><a href="tel:+34922524606">922 52 46 06</a></b><span data-i="telD">Llama para encargar tu pedido, para recoger o a domicilio</span></div></div>
+   <div class="lin"><svg class="ic"><use href="#i-moto"/></svg><div><b data-i="domT">Servicio a domicilio</b><span data-i="domD">Transporte 2,70 € · pedido mínimo 10 €.</span><br><span data-i="tarj">Pago con tarjeta a partir de 20 €.</span></div></div>
+   <div class="lin"><svg class="ic"><use href="#i-clock"/></svg><div style="flex:1"><b data-i="hT">Horario</b><table class="hor" id="hor"></table></div></div>
+   <div class="actions">
+    <a class="btn btn-a" href="tel:+34922524606"><svg class="ic"><use href="#i-tel"/></svg><span data-i="bLlamar">Llamar</span></a>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante%20Hong%20Kong%20G%C3%BC%C3%ADmar&amp;query_place_id=ChIJvxMMM5wuQAwRXmFMYYbkicI" target="_blank" rel="noopener"><svg class="ic"><use href="#i-map"/></svg><span data-i="bLlegar">Cómo llegar</span></a>
+   </div>
+  </div>
+  <div class="mapa"><iframe title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Restaurante%20Hong%20Kong%2C%20Av.%20del%20Obispo%20P%C3%A9rez%20C%C3%A1ceres%2018%2C%20G%C3%BC%C3%ADmar&amp;z=17&amp;output=embed"></iframe></div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <svg class="sello" viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" rx="7" fill="#B3261E" filter="url(#tinta)"/><rect x="10" y="10" width="80" height="80" rx="3" fill="none" stroke="#F6EEE2" stroke-width="2.2" filter="url(#tinta)"/><text x="50" y="47" text-anchor="middle" font-family="ZHK" font-size="34" fill="#F6EEE2">香</text><text x="50" y="83" text-anchor="middle" font-family="ZHK" font-size="34" fill="#F6EEE2">港</text></svg>
+ <b>Hong Kong</b>
+ <div>Restaurante Chino Hong Kong · Av. del Obispo Pérez Cáceres, 18 · Güímar</div>
+ <div style="margin-top:6px">© <span id="y">2026</span></div>
+</div></footer>
+
+<nav class="barra" aria-label="Accesos rápidos">
+ <a href="tel:+34922524606"><svg class="ic"><use href="#i-tel"/></svg><span data-i="bLlamar">Llamar</span></a>
+ <a class="m" href="#carta"><svg class="ic"><use href="#i-menu"/></svg><span data-i="nCarta">Carta</span></a>
+ <a href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante%20Hong%20Kong%20G%C3%BC%C3%ADmar&amp;query_place_id=ChIJvxMMM5wuQAwRXmFMYYbkicI" target="_blank" rel="noopener"><svg class="ic"><use href="#i-map"/></svg><span data-i="bLlegar">Cómo llegar</span></a>
+</nav>
+
+<script src="app.js?v=1"></script>
+</body>
+</html>
