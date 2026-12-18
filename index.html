@@ -141,17 +141,31 @@ footer img{height:44px;width:auto;margin:0 auto 14px;display:block;opacity:.9}
 .rv.on{opacity:1;transform:none}
 
 /* animación de entrada */
-.intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:var(--bg);animation:fuera .7s cubic-bezier(.7,0,.3,1) 2s forwards;pointer-events:none}
-.intro::before,.intro::after{content:"";position:absolute;top:0;bottom:0;width:50%;background:linear-gradient(90deg,#7E0D12,var(--rojo));animation:cortina 1s cubic-bezier(.7,0,.3,1) 1.3s forwards}
-.intro::before{left:0}.intro::after{right:0;background:linear-gradient(270deg,#7E0D12,var(--rojo));animation-name:cortina2}
-.intro img{position:relative;z-index:1;width:min(560px,82vw);height:auto;animation:sello 1.1s cubic-bezier(.2,1.2,.4,1) both;filter:drop-shadow(0 0 14px rgba(255,255,255,.4))}
+.intro{position:fixed;inset:0;z-index:100;perspective:1600px;pointer-events:none;animation:fuera .3s ease 3.1s forwards;background:transparent}
+.intro .puerta{position:absolute;top:0;bottom:0;width:50%;overflow:hidden;backface-visibility:hidden;
+ background:radial-gradient(circle,#FBE3A3 0 15%,#C7953A 22%,rgba(0,0,0,.4) 29%,transparent 34%) calc(50vw / 16) calc(50vw / 16)/calc(50vw / 8) calc(50vw / 8),linear-gradient(90deg,#6E0B0F,#B3141C 30%,#A01219 70%,#6E0B0F);
+ box-shadow:inset 0 0 0 10px #4A0709,inset 0 0 0 13px #C9A04C,inset 0 0 0 22px #5C0A0D,inset 0 0 60px rgba(0,0,0,.6)}
+.intro .puerta::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 50%,transparent 40%,rgba(0,0,0,.45))}
+.intro .pi{left:0;transform-origin:0 50%;animation:abreI 1.15s cubic-bezier(.6,0,.25,1) 1.95s forwards}
+.intro .pd{right:0;transform-origin:100% 50%;animation:abreD 1.15s cubic-bezier(.6,0,.25,1) 1.95s forwards}
+.intro .aldaba{position:absolute;top:56%;width:54px;height:54px;border-radius:50%;border:5px solid #E4B85F;box-shadow:0 0 0 2px #7A5520,inset 0 0 0 2px #7A5520,0 6px 12px rgba(0,0,0,.5)}
+.intro .aldaba::before{content:"";position:absolute;left:50%;top:-22px;width:30px;height:30px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle at 40% 35%,#FCE3A0,#C9973E 60%,#7A5520)}
+.intro .pi .aldaba{right:26px}.intro .pd .aldaba{left:26px}
+.intro .letrero{position:absolute;left:50%;top:22%;z-index:2;width:min(640px,86vw);transform:translateX(-50%);animation:letreroFuera .5s ease 1.75s forwards}
+.intro .letrero .marco{padding:16px 18px;border-radius:5px;background:linear-gradient(180deg,#E57AAE,#CF4F8C);border:5px solid #C9A367;box-shadow:0 0 0 1px #6E4C1E,0 0 70px rgba(224,106,160,.55),inset 0 0 40px rgba(255,255,255,.25);animation:enciende 1.3s ease .25s both}
+.intro .letrero img{display:block;width:100%;height:auto;filter:drop-shadow(0 0 6px rgba(255,255,255,.55))}
+.intro .letrero .cuel{display:flex;justify-content:space-between;padding:0 16%;height:40px;margin-top:-40px}
+.intro .letrero .cuel i{width:2px;background:linear-gradient(#8A6424,#E4B85F)}
+.intro .bienv{margin-top:18px;text-align:center;font:400 22px/1 ZH,serif;letter-spacing:.6em;margin-right:-.6em;color:#F3CF7E;text-shadow:0 0 14px rgba(243,207,122,.45);animation:aparece .8s ease 1s both}
+@keyframes abreI{to{transform:rotateY(-108deg);filter:brightness(.5)}}
+@keyframes abreD{to{transform:rotateY(108deg);filter:brightness(.5)}}
+@keyframes letreroFuera{to{opacity:0;transform:translateX(-50%) translateY(-14px) scale(.97)}}
+@keyframes aparece{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes fuera{to{opacity:0;visibility:hidden}}
 .ya-visto .intro{display:none}
 .ya-visto .cartel{animation:neon 9s linear 1.5s infinite}
-@keyframes sello{0%{opacity:0;transform:scale(.7)}100%{opacity:1;transform:none}}
-@keyframes cortina{to{transform:translateX(-100%)}}
-@keyframes cortina2{to{transform:translateX(100%)}}
 @keyframes fuera{to{opacity:0;visibility:hidden}}
-.cartel{animation-delay:2.1s,5.7s}
+.cartel{animation-delay:2.2s,5.8s}
 
 @media(max-width:900px){.menus{grid-template-columns:1fr 1fr}}
 @media(max-width:860px){
@@ -236,7 +250,7 @@ footer .zh{display:block;font:400 26px/1 ZH,serif;letter-spacing:.4em;margin:0 0
  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
 </svg>
 
-<div class="intro" aria-hidden="true"><img src="assets/logo.svg" alt=""></div>
+<div class="intro" aria-hidden="true"><div class="puerta pi"><span class="aldaba"></span></div><div class="puerta pd"><span class="aldaba"></span></div><div class="letrero"><div class="cuel"><i></i><i></i></div><div class="marco"><img src="assets/logo.svg" alt=""></div><div class="bienv">歡迎光臨</div></div></div>
 
 <header class="top"><div class="wrap">
  <a class="brand" href="#inicio" aria-label="Restaurante Chino Hong Kong"><img src="assets/logo.svg" alt="Restaurante Chino Hong Kong"></a>
