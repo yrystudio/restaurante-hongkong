@@ -1,0 +1,3 @@
+Web del Restaurante Chino Hong Kong (Güímar) · YRY
+- La carta se cambia en app.js (CARTA y MENUS).
+- El horario se cambia en app.js (HORARIO).
