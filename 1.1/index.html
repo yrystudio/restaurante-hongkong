@@ -179,7 +179,7 @@ html:not(.ya-visto) .hero .in>*{animation-delay:2.4s}
  .hero{min-height:auto;padding:40px 0 150px}
  .sol{right:-70px;top:18px;width:220px;opacity:.85}
  .vert{right:calc(110px - 70px - .5em);top:6px;font-size:84px;opacity:.92}
- .hero .in>.sello{margin-bottom:150px}
+ .hero .in{padding-top:190px}
  .hero .in{max-width:none}
  .items{grid-template-columns:1fr}
  .donde{grid-template-columns:1fr}
@@ -191,10 +191,10 @@ html:not(.ya-visto) .hero .in>*{animation-delay:2.4s}
 @media(max-width:400px){.brand b{font-size:16px;letter-spacing:.14em}.rtop .l{display:none}.rtop{padding:0 10px}.langs button{padding:6px 7px}.brand b{font-size:17px;letter-spacing:.16em}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 
-.logo{display:block;width:min(560px,100%);height:auto;margin:18px 0 0 -10px}
+.logo{display:block;width:min(580px,100%);height:auto;margin:18px 0 0 -10px}
 .blogo{height:38px;width:auto;display:block}
-.intro .lt{position:absolute;bottom:20%;left:50%;width:min(560px,86vw);height:auto;transform:translateX(-50%);margin:0;animation:apar2 1s ease .9s both}
-@keyframes apar2{from{opacity:0;transform:translate(-50%,10px)}to{opacity:1;transform:translate(-50%,0)}}
+.intro .lt{width:min(620px,86vw);height:auto;animation:apar2 1.3s cubic-bezier(.2,.7,.2,1) .2s both}
+@keyframes apar2{from{opacity:0;transform:scale(.94);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
 .flogo{display:block;width:min(360px,80vw);height:auto;margin:0 auto 16px}
 @media(max-width:600px){.blogo{height:30px}}
 @media(max-width:400px){.blogo{height:24px}.brand .sello{width:34px;height:34px}}
@@ -212,10 +212,10 @@ html:not(.ya-visto) .hero .in>*{animation-delay:2.4s}
  <symbol id="i-nudo" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.2"><rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)"/><rect x="9" y="9" width="6" height="6" transform="rotate(45 12 12)"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3"/></g></symbol>
 </svg>
 
-<div class="intro" aria-hidden="true"><svg class="sello" viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" rx="7" fill="#B3261E" filter="url(#tinta)"/><rect x="10" y="10" width="80" height="80" rx="3" fill="none" stroke="#F6EEE2" stroke-width="2.2" filter="url(#tinta)"/><text x="50" y="47" text-anchor="middle" font-family="ZHK" font-size="34" fill="#F6EEE2">香</text><text x="50" y="83" text-anchor="middle" font-family="ZHK" font-size="34" fill="#F6EEE2">港</text></svg><img class="lt" src="assets/logo-papel.svg" alt=""></div>
+<div class="intro" aria-hidden="true"><img class="lt" src="assets/logo-papel.svg" alt=""></div>
 
 <header class="top"><div class="wrap">
- <a class="brand" href="#inicio" aria-label="Restaurante Chino Hong Kong"><svg class="sello" viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" rx="7" fill="#B3261E" filter="url(#tinta)"/><rect x="10" y="10" width="80" height="80" rx="3" fill="none" stroke="#F6EEE2" stroke-width="2.2" filter="url(#tinta)"/><text x="50" y="47" text-anchor="middle" font-family="ZHK" font-size="34" fill="#F6EEE2">香</text><text x="50" y="83" text-anchor="middle" font-family="ZHK" font-size="34" fill="#F6EEE2">港</text></svg><img class="blogo" src="assets/logo-papel.svg" alt="Restaurante Chino Hong Kong" width="1860" height="335"></a>
+ <a class="brand" href="#inicio" aria-label="Restaurante Chino Hong Kong"><img class="blogo" src="assets/logo-papel.svg" alt="Restaurante Chino Hong Kong" width="1860" height="335"></a>
  <nav class="nav"><a href="#menus" data-i="nMen">Menús</a><a href="#carta" data-i="nCarta">Carta</a><a href="#donde" data-i="nDonde">Dónde estamos</a></nav>
  <div class="tr"><a class="rtop" href="https://search.google.com/local/writereview?placeid=ChIJvxMMM5wuQAwRXmFMYYbkicI" target="_blank" rel="noopener" aria-label="Déjanos tu reseña en Google"><svg><use href="#i-star"/></svg><span class="l" data-i="rTop">Reseña</span></a>
  <div class="langs" role="group" aria-label="Idioma"><button data-l="es" aria-pressed="true">ES</button><button data-l="en" aria-pressed="false">EN</button><button data-l="fr" aria-pressed="false">FR</button><button data-l="de" aria-pressed="false">DE</button></div></div>
@@ -237,7 +237,6 @@ html:not(.ya-visto) .hero .in>*{animation-delay:2.4s}
   <path fill="url(#m3)" d="M0 268 C90 250 160 230 240 238 C320 246 360 275 440 270 C540 263 590 236 690 240 C790 244 830 272 930 270 C1030 268 1090 240 1180 242 C1270 244 1340 268 1440 262 V300 H0Z"/>
  </svg>
  <div class="wrap" style="width:100%"><div class="in">
-  <svg class="sello" viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" rx="7" fill="#B3261E" filter="url(#tinta)"/><rect x="10" y="10" width="80" height="80" rx="3" fill="none" stroke="#F6EEE2" stroke-width="2.2" filter="url(#tinta)"/><text x="50" y="47" text-anchor="middle" font-family="ZHK" font-size="34" fill="#F6EEE2">香</text><text x="50" y="83" text-anchor="middle" font-family="ZHK" font-size="34" fill="#F6EEE2">港</text></svg>
   <span class="cap" data-i="tag">Restaurante chino · Güímar</span>
   <img class="logo" src="assets/logo-papel.svg" alt="Restaurante Chino Hong Kong" width="1860" height="335">
   <h1 data-i="h1">Cocina china, hecha al momento</h1>
@@ -300,7 +299,6 @@ html:not(.ya-visto) .hero .in>*{animation-delay:2.4s}
 </main>
 
 <footer><div class="wrap">
- <svg class="sello" viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" rx="7" fill="#B3261E" filter="url(#tinta)"/><rect x="10" y="10" width="80" height="80" rx="3" fill="none" stroke="#F6EEE2" stroke-width="2.2" filter="url(#tinta)"/><text x="50" y="47" text-anchor="middle" font-family="ZHK" font-size="34" fill="#F6EEE2">香</text><text x="50" y="83" text-anchor="middle" font-family="ZHK" font-size="34" fill="#F6EEE2">港</text></svg>
  <img class="flogo" src="assets/logo-papel.svg" alt="Restaurante Chino Hong Kong">
  <div>Restaurante Chino Hong Kong · Av. del Obispo Pérez Cáceres, 18 · Güímar</div>
  <div style="margin-top:6px">© <span id="y">2026</span></div>
