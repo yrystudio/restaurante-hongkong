@@ -166,6 +166,64 @@ footer img{height:44px;width:auto;margin:0 auto 14px;display:block;opacity:.9}
 @media(max-width:600px){.menus{grid-template-columns:1fr}}
 @media(max-width:400px){.rtop .l{display:none}.rtop{padding:0 11px}.langs button{padding:6px 8px}.brand img{height:28px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+@font-face{font-family:ZH;src:url(fuentes/zh-bold.woff) format("woff");font-display:block}
+@font-face{font-family:ZHK;src:url(fuentes/zh-black.woff) format("woff");font-display:block}
+body{background-image:radial-gradient(120% 60% at 50% 0%,rgba(150,15,20,.35),transparent 60%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='%23140808' stroke='%23E4B85F' stroke-opacity='.07' stroke-width='1.2'%3E%3Ccircle cx=%220%22 cy=%2240%22 r=%2236%22/%3E%3Ccircle cx=%220%22 cy=%2240%22 r=%2227%22/%3E%3Ccircle cx=%220%22 cy=%2240%22 r=%2218%22/%3E%3Ccircle cx=%220%22 cy=%2240%22 r=%229%22/%3E%3Ccircle cx=%2280%22 cy=%2240%22 r=%2236%22/%3E%3Ccircle cx=%2280%22 cy=%2240%22 r=%2227%22/%3E%3Ccircle cx=%2280%22 cy=%2240%22 r=%2218%22/%3E%3Ccircle cx=%2280%22 cy=%2240%22 r=%229%22/%3E%3Ccircle cx=%2240%22 cy=%2280%22 r=%2236%22/%3E%3Ccircle cx=%2240%22 cy=%2280%22 r=%2227%22/%3E%3Ccircle cx=%2240%22 cy=%2280%22 r=%2218%22/%3E%3Ccircle cx=%2240%22 cy=%2280%22 r=%229%22/%3E%3Ccircle cx=%22-40%22 cy=%2280%22 r=%2236%22/%3E%3Ccircle cx=%22-40%22 cy=%2280%22 r=%2227%22/%3E%3Ccircle cx=%22-40%22 cy=%2280%22 r=%2218%22/%3E%3Ccircle cx=%22-40%22 cy=%2280%22 r=%229%22/%3E%3Ccircle cx=%22120%22 cy=%2280%22 r=%2236%22/%3E%3Ccircle cx=%22120%22 cy=%2280%22 r=%2227%22/%3E%3Ccircle cx=%22120%22 cy=%2280%22 r=%2218%22/%3E%3Ccircle cx=%22120%22 cy=%2280%22 r=%229%22/%3E%3Ccircle cx=%220%22 cy=%22120%22 r=%2236%22/%3E%3Ccircle cx=%220%22 cy=%22120%22 r=%2227%22/%3E%3Ccircle cx=%220%22 cy=%22120%22 r=%2218%22/%3E%3Ccircle cx=%220%22 cy=%22120%22 r=%229%22/%3E%3Ccircle cx=%2280%22 cy=%22120%22 r=%2236%22/%3E%3Ccircle cx=%2280%22 cy=%22120%22 r=%2227%22/%3E%3Ccircle cx=%2280%22 cy=%22120%22 r=%2218%22/%3E%3Ccircle cx=%2280%22 cy=%22120%22 r=%229%22/%3E%3C/g%3E%3C/svg%3E");background-size:auto,80px 80px}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;box-shadow:inset 0 0 180px rgba(0,0,0,.65)}
+main,header,footer{position:relative;z-index:1}
+
+/* tejado y farolillos */
+.tejado{display:block;width:min(900px,104%);height:auto;margin:0 auto -6px;position:relative;z-index:2;background:none;clip-path:none;opacity:1;filter:drop-shadow(0 10px 18px rgba(0,0,0,.6))}
+.cuerdas{position:relative;max-width:760px;margin:0 auto;height:22px}
+.cuerdas::before,.cuerdas::after{content:"";position:absolute;top:0;width:2px;height:22px;background:linear-gradient(#E4B85F,#8A6424)}
+.cuerdas::before{left:14%}.cuerdas::after{right:14%}
+.farol{position:absolute;top:0;width:58px;z-index:3;transform-origin:50% 0;animation:balanceo 5s ease-in-out infinite}
+.farol.i{left:max(2%,calc(50% - 520px))}.farol.d{right:max(2%,calc(50% - 520px));animation-delay:-2.5s}
+.farol .hilo{display:block;width:2px;height:70px;margin:0 auto;background:linear-gradient(#8A6424,#E4B85F)}
+.farol .cuerpo{position:relative;display:grid;place-items:center;height:76px;border-radius:46%;background:radial-gradient(circle at 50% 45%,#FF6A3D,#D4171F 45%,#7E0D12);box-shadow:0 0 40px rgba(255,80,40,.55),inset 0 0 12px rgba(0,0,0,.35);color:#F7D58E;font:400 22px/1 ZHK,serif}
+.farol .cuerpo::before,.farol .cuerpo::after{content:"";position:absolute;left:14px;right:14px;height:9px;background:linear-gradient(#F3CF7E,#A87A2C);border-radius:2px}
+.farol .cuerpo::before{top:-4px}.farol .cuerpo::after{bottom:-4px}
+.farol .borla{display:block;width:8px;height:34px;margin:2px auto 0;background:repeating-linear-gradient(90deg,#E4B85F 0 1px,#C2161F 1px 2px);border-radius:0 0 4px 4px}
+@keyframes balanceo{0%,100%{transform:rotate(4deg)}50%{transform:rotate(-4deg)}}
+
+/* títulos con carácter chino */
+.hd .zh{display:block;font:400 34px/1 ZH,serif;letter-spacing:.3em;margin-right:-.3em;color:var(--oro);text-shadow:0 0 18px rgba(228,184,95,.35)}
+.hd .cap{display:block;margin-top:12px}
+.hd h2{background:linear-gradient(180deg,#FFF3DE,#E9C37B);-webkit-background-clip:text;background-clip:text;color:transparent}
+.orn{gap:10px}
+.orn::before,.orn::after{width:110px}
+.orn span{width:11px;height:11px;background:var(--rojo);border-color:var(--oro)}
+
+/* menús lacados */
+.mn{background:linear-gradient(160deg,#5A0C10,#2A0708 70%);border:1px solid #8A6424;overflow:hidden;box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.mn::before{inset:6px;border:1px solid rgba(228,184,95,.45);border-radius:9px}
+.mn::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.06) 50%,transparent 60%)}
+.mz{position:absolute;right:14px;bottom:-16px;font:400 100px/1 ZHK,serif;color:rgba(228,184,95,.09)}
+.ml{color:#F7D58E}
+.mh strong{font:600 21px/1 DMS,sans-serif;color:#F7D58E}
+
+/* carta */
+.cat h3{gap:16px}
+.cat h3::before{display:none}
+.cat h3 .zh{flex:none;width:50px;height:50px;display:grid;place-items:center;border-radius:4px;background:linear-gradient(160deg,#D61F28,#7E0D12);color:#F7D58E;font:400 21px/1 ZHK,serif;box-shadow:inset 0 0 0 2px #7E0D12,inset 0 0 0 3px #E4B85F,0 6px 14px rgba(0,0,0,.35)}
+.cat h3 .t{font-size:32px;background:linear-gradient(180deg,#FFF3DE,#E9C37B);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cat h3::after{background:linear-gradient(90deg,var(--oro),rgba(194,22,31,.6) 40%,transparent)}
+.num{background:transparent;border:1px solid rgba(228,184,95,.55);color:#F3CF7E;border-radius:3px;transform:skewX(-8deg)}
+.pr{font:600 16px/1 DMS,sans-serif;color:#F3CF7E;letter-spacing:.02em}
+.it{transition:background .2s}
+.it:hover{background:linear-gradient(90deg,rgba(194,22,31,.12),transparent)}
+
+/* reseñas lacadas */
+.res{position:relative;overflow:hidden;background:linear-gradient(160deg,#6E0E13,#2A0708 75%);border:1px solid #8A6424;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.res::before{content:"評價";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:400 230px/1 ZHK,serif;color:rgba(228,184,95,.06);white-space:nowrap}
+.res::after{content:"";position:absolute;inset:8px;border:1px solid rgba(228,184,95,.4);border-radius:12px;pointer-events:none}
+.res>*{position:relative}
+
+.info{background:linear-gradient(180deg,#22100F,#170909);border-color:#4A2420}
+.info h3{color:#F3CF7E}
+footer .zh{display:block;font:400 26px/1 ZH,serif;letter-spacing:.4em;margin:0 0 14px .4em;color:var(--oro)}
+@media(max-width:860px){.farol{width:42px}.farol .hilo{height:40px}.farol .cuerpo{height:54px;font-size:16px}.farol .borla{height:24px}.farol.i{left:6px}.farol.d{right:6px}.hd .zh{font-size:28px}.cat h3 .t{font-size:28px}.cat h3 .zh{width:44px;height:44px;font-size:18px}}
 </style>
 </head>
 <body>
@@ -188,8 +246,14 @@ footer img{height:44px;width:auto;margin:0 auto 14px;display:block;opacity:.9}
 </div></header>
 
 <main id="inicio">
-<div class="hero"><div class="wrap">
- <span class="tejado" aria-hidden="true"></span>
+<div class="hero"><span class="farol i" aria-hidden="true"><span class="hilo"></span><span class="cuerpo">福</span><span class="borla"></span></span><span class="farol d" aria-hidden="true"><span class="hilo"></span><span class="cuerpo">福</span><span class="borla"></span></span><div class="wrap">
+ <svg class="tejado" viewBox="0 0 900 120" aria-hidden="true"><defs><linearGradient id="tj" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A1410"/><stop offset="1" stop-color="#160707"/></linearGradient><linearGradient id="or" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8A6424"/><stop offset=".5" stop-color="#F3CF7E"/><stop offset="1" stop-color="#8A6424"/></linearGradient></defs>
+<path d="M450 6 C520 8 620 30 700 52 C770 72 830 80 892 66 C870 92 830 104 780 104 H120 C70 104 30 92 8 66 C70 80 130 72 200 52 C280 30 380 8 450 6Z" fill="url(#tj)"/>
+<g stroke="rgba(228,184,95,.18)" stroke-width="2"><path d="M150 45 V100"/><path d="M180 42 V100"/><path d="M210 40 V100"/><path d="M240 37 V100"/><path d="M270 34 V100"/><path d="M300 32 V100"/><path d="M330 29 V100"/><path d="M360 26 V100"/><path d="M390 23 V100"/><path d="M420 21 V100"/><path d="M450 18 V100"/><path d="M480 21 V100"/><path d="M510 23 V100"/><path d="M540 26 V100"/><path d="M570 29 V100"/><path d="M600 32 V100"/><path d="M630 34 V100"/><path d="M660 37 V100"/><path d="M690 40 V100"/><path d="M720 42 V100"/><path d="M750 45 V100"/></g>
+<path d="M8 66 C70 80 130 72 200 52 C280 30 380 8 450 6 C520 8 620 30 700 52 C770 72 830 80 892 66" fill="none" stroke="url(#or)" stroke-width="5" stroke-linecap="round"/>
+<rect x="110" y="100" width="680" height="12" rx="2" fill="#7E0D12" stroke="url(#or)" stroke-width="2"/>
+<circle cx="450" cy="4" r="6" fill="#F3CF7E"/></svg>
+ <div class="cuerdas" aria-hidden="true"></div>
  <div class="cartel"><img src="assets/logo.svg" alt="Restaurante Chino Hong Kong"></div>
  <span class="cap tag" data-i="tag">Restaurante chino · Güímar</span>
  <h1 data-i="h1">Cocina china, hecha al momento</h1>
@@ -204,12 +268,12 @@ footer img{height:44px;width:auto;margin:0 auto 14px;display:block;opacity:.9}
 </div></div>
 
 <section id="menus"><div class="wrap">
- <div class="hd rv"><span class="cap" data-i="mCap">Para compartir</span><h2 data-i="mT">Menús especiales</h2><div class="orn"><span></span></div></div>
+ <div class="hd rv"><span class="zh" aria-hidden="true">套餐</span><span class="cap" data-i="mCap">Para compartir</span><h2 data-i="mT">Menús especiales</h2><div class="orn"><span></span></div></div>
  <div class="menus" id="menus-in"></div>
 </div></section>
 
 <section id="carta">
- <div class="wrap hd rv"><span class="cap" data-i="cCap">Nuestra carta</span><h2 data-i="cT">La carta</h2><div class="orn"><span></span></div></div>
+ <div class="wrap hd rv"><span class="zh" aria-hidden="true">菜單</span><span class="cap" data-i="cCap">Nuestra carta</span><h2 data-i="cT">La carta</h2><div class="orn"><span></span></div></div>
  <div class="tabs"><div class="in" id="tabs"></div></div>
  <div class="wrap">
   <input class="buscar" id="buscar" type="search" placeholder="Busca un plato o un número…" aria-label="Buscar en la carta">
@@ -233,7 +297,7 @@ footer img{height:44px;width:auto;margin:0 auto 14px;display:block;opacity:.9}
 </div></section>
 
 <section id="donde"><div class="wrap">
- <div class="hd rv"><span class="cap" data-i="dCap">Te esperamos</span><h2 data-i="dT">Dónde estamos</h2><div class="orn"><span></span></div></div>
+ <div class="hd rv"><span class="zh" aria-hidden="true">歡迎光臨</span><span class="cap" data-i="dCap">Te esperamos</span><h2 data-i="dT">Dónde estamos</h2><div class="orn"><span></span></div></div>
  <div class="donde rv">
   <div class="info">
    <h3>Restaurante Chino Hong Kong</h3>
@@ -253,6 +317,7 @@ footer img{height:44px;width:auto;margin:0 auto 14px;display:block;opacity:.9}
 
 <footer><div class="wrap">
  <img src="assets/logo.svg" alt="">
+ <span class="zh" aria-hidden="true">香港</span>
  <div>Restaurante Chino Hong Kong · Av. del Obispo Pérez Cáceres, 18 · Güímar</div>
  <div style="margin-top:6px">© <span id="y">2026</span></div>
 </div></footer>
@@ -263,6 +328,6 @@ footer img{height:44px;width:auto;margin:0 auto 14px;display:block;opacity:.9}
  <a href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante%20Hong%20Kong%20G%C3%BC%C3%ADmar&amp;query_place_id=ChIJvxMMM5wuQAwRXmFMYYbkicI" target="_blank" rel="noopener"><svg class="ic"><use href="#i-map"/></svg><span data-i="bLlegar">Cómo llegar</span></a>
 </nav>
 
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>
