@@ -206,6 +206,9 @@ html[data-tema=rojo] .mapa iframe,html[data-tema=oscuro] .mapa iframe{filter:inv
 .temas button[aria-pressed=true]{outline:2px solid var(--rojo);outline-offset:2px}
 .temas [data-t=papel]{background:#F4ECDF}.temas [data-t=oscuro]{background:#14100E}.temas [data-t=rojo]{background:#9A1A14}
 @media(max-width:860px){.temas{bottom:calc(66px + env(safe-area-inset-bottom));left:10px}}
+
+/* sin mapa incrustado */
+.donde{grid-template-columns:minmax(0,1fr)!important;max-width:760px;margin-left:auto;margin-right:auto}
 </style>
 </head>
 <body>
@@ -299,7 +302,6 @@ html[data-tema=rojo] .mapa iframe,html[data-tema=oscuro] .mapa iframe{filter:inv
     <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante%20Hong%20Kong%20G%C3%BC%C3%ADmar&amp;query_place_id=ChIJvxMMM5wuQAwRXmFMYYbkicI" target="_blank" rel="noopener"><svg class="ic"><use href="#i-map"/></svg><span data-i="bLlegar">Cómo llegar</span></a>
    </div>
   </div>
-  <div class="mapa"><iframe title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Restaurante%20Hong%20Kong%2C%20Av.%20del%20Obispo%20P%C3%A9rez%20C%C3%A1ceres%2018%2C%20G%C3%BC%C3%ADmar&amp;z=17&amp;output=embed"></iframe></div>
  </div>
 </div></section>
 </main>
